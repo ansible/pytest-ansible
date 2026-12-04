@@ -348,7 +348,8 @@ fail-on = ["useless-suppression"]
 [tool.pytest.ini_options]
 addopts = "-ra --showlocals --durations=10"
 cache_dir = "./.cache/.pytest"
-filterwarnings = ["error", "ignore::ResourceWarning", "ignore:This process \\(pid=.*\\) is multi-threaded, use of fork\\(\\) may lead to deadlocks in the child.:DeprecationWarning", "ignore:AnsibleCollectionFinder has already been configured:UserWarning", "ignore:Host management is deprecated and will be removed in a future release:DeprecationWarning", "ignore:ansible_host fixture is deprecated and will be removed in a future release.:DeprecationWarning", "ignore:ansible_group fixture is deprecated and will be removed in a future release.:DeprecationWarning", "ignore:pytest-ansible no longer supports the '--connection' option:DeprecationWarning", "ignore:Running Molecule scenarios via pytest-ansible is deprecated:DeprecationWarning"]
+# ansible-core devel imports DSA symbols deprecated by cryptography 51.
+filterwarnings = ["error", "ignore::ResourceWarning", "ignore:This process \\(pid=.*\\) is multi-threaded, use of fork\\(\\) may lead to deadlocks in the child.:DeprecationWarning", "ignore:AnsibleCollectionFinder has already been configured:UserWarning", "ignore:Host management is deprecated and will be removed in a future release:DeprecationWarning", "ignore:ansible_host fixture is deprecated and will be removed in a future release.:DeprecationWarning", "ignore:ansible_group fixture is deprecated and will be removed in a future release.:DeprecationWarning", "ignore:pytest-ansible no longer supports the '--connection' option:DeprecationWarning", "ignore:Running Molecule scenarios via pytest-ansible is deprecated:DeprecationWarning", 'ignore:DSA is deprecated and support will be removed in a future release\.:cryptography.utils.CryptographyDeprecationWarning:^ansible\._internal\._ssh\._ssh_agent$']
 junit_family = "xunit2"
 markers = ["old", "unit", "requires_ansible_v2"]
 testpaths = "tests"
