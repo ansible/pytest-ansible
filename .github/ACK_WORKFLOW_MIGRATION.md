@@ -41,8 +41,14 @@ also retain their scheduled, manual, release, and merge-group source events.
 
 ## Rollout and verification
 
-1. Review and merge the shared team-devtools implementation and then the callers.
-   Callers pin the shared implementation to a reviewed commit. A new trusted
+Track live evidence in [the rollout checklist](https://github.com/ansible/pytest-ansible/issues/637).
+Keep AAP-103650 open until steps 2–6 have linked production results. A migrated
+PR-event ACK must run real jobs and succeed before merge; legacy green checks
+are not proof. Trusted followers only run once their definitions are on the
+default branch.
+
+1. Shared team-devtools PR #551 has merged. All three shared calls pin reviewed
+   merge commit `5c301590627b226ba341527cecedaefb00f23bf4` on shared main. A new trusted
    follow-up runs only after its definition exists on the default branch.
 2. Smoke-test a same-repository PR and a fork PR. Verify conventional title edits,
    label additions/removals, and new commits rerun ACK, and labels are applied
