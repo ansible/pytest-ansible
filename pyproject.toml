@@ -2,7 +2,7 @@
 
 [project]
 authors = [{ "name" = "Ansible by Red Hat", "email" = "info@ansible.com" }]
-classifiers = ["Development Status :: 5 - Production/Stable", "Intended Audience :: Developers", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent", "Programming Language :: Python", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.10", "Programming Language :: Python :: 3.11", "Programming Language :: Python :: 3.12", "Programming Language :: Python :: 3.13", "Topic :: Software Development :: Quality Assurance", "Topic :: Software Development :: Testing", "Topic :: Utilities"]
+classifiers = ["Development Status :: 5 - Production/Stable", "Intended Audience :: Developers", "License :: OSI Approved :: MIT License", "Operating System :: OS Independent", "Programming Language :: Python", "Programming Language :: Python :: 3", "Programming Language :: Python :: 3.11", "Programming Language :: Python :: 3.12", "Programming Language :: Python :: 3.13", "Topic :: Software Development :: Quality Assurance", "Topic :: Software Development :: Testing", "Topic :: Utilities"]
 dependencies = ["ansible-compat>=25.8.2", "ansible-core>=2.16.19,!=2.17.*", "cffi>=1.15.1", "packaging>=23.2", "pytest>=6", "pytest-xdist>=3.8.0", "typing-extensions>=4.15.0"]
 description = "Plugin for pytest to simplify calling ansible modules from tests or fixtures"
 dynamic = ["version"]
@@ -11,7 +11,7 @@ license = { text = "MIT" }
 maintainers = [{ "name" = "Ansible by Red Hat", "email" = "info@ansible.com" }]
 name = "pytest-ansible"
 readme = "README.md"
-requires-python = ">=3.10"
+requires-python = ">=3.11.5"
 
 [project.urls]
 changelog = "https://github.com/ansible/pytest-ansible/releases"
@@ -446,7 +446,7 @@ description = "Run all linters"
 skip_install = true
 
 [tool.tox.env.lower]
-base_python = ["python3.10"]
+base_python = ["python3.11"]
 dependency_groups = ["dev"]
 description = "Install using lowest constraints possible."
 runner = "uv-venv-runner"
