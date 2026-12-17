@@ -44,6 +44,7 @@
 
 ### 1.2.1 (2015-03-02)
 
+<!-- cspell:ignore pandoc -->
 - Use pandoc to convert existing markdown into pypi friendly rst
 
 ### 1.2 (2015-03-02)
